@@ -10,8 +10,14 @@ Create a .env file from the .env.example given and add your own properties to th
 
 `
 WEATHER_API_KEY=
+`
+`
 REDIS_HOST=
+`
+`
 REDIS_PORT=
+`
+`
 REDIS_PASSWORD=
 `
 
