@@ -23,6 +23,8 @@ REDIS_PASSWORD=
 
 ## How to use the API using Postman
 Hit the endpoint
+`
 "http://localhost:8080/weather?city=London,UK"
+`
 Please note: Visual Crossing API uses Town,Country so make sure to include both
 
