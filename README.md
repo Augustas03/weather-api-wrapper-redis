@@ -1,1 +1,22 @@
+# Weather API with Redis Caching
+
+Spring Boot REST API that fetches weather data from the **Visual Crossing API** and uses **Redis** to cache the results.
+
+## Architecture
 <img width="1435" height="719" alt="image" src="https://github.com/user-attachments/assets/9e96746f-af3a-43e9-80d7-04d99465c04b" />
+
+## Configuration
+Create a .env file from the .env.example given and add your own properties to the following 
+
+`
+WEATHER_API_KEY=
+REDIS_HOST=
+REDIS_PORT=
+REDIS_PASSWORD=
+`
+
+## How to use the API using Postman
+Hit the endpoint
+"http://localhost:8080/weather?city=London,UK"
+Please note: Visual Crossing API uses Town,Country so make sure to include both
+
