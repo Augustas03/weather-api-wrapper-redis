@@ -26,5 +26,13 @@ Hit the endpoint
 `
 "http://localhost:8080/weather?city=London,UK"
 `
-Please note: Visual Crossing API uses Town,Country so make sure to include both
+Please note: Visual Crossing API uses Town,Country so make sure to include both.
 
+
+## Findings
+
+Without Redis : queries for getting weather averaged 500ms - 1000ms.
+
+With Redis implemented : queries for getting weather for frequent searches averaged around 20ms.
+
+Key Note : Using Redis for frequently accessed data can reduce overall latency by 25x - 50x showing its strong capabilities.
