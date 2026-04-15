@@ -36,3 +36,15 @@ Without Redis : queries for getting weather averaged 500ms - 1000ms.
 With Redis implemented : queries for getting weather for frequent searches averaged around 20ms.
 
 Key Note : Using Redis for frequently accessed data can reduce overall latency by 25x - 50x showing its strong capabilities.
+
+# Examples
+Search is not cached:
+<img width="957" height="883" alt="slow_redis" src="https://github.com/user-attachments/assets/45a289dc-0c0f-4ea6-bb72-bc14cd29229e" />
+
+Search is cached:
+<img width="958" height="884" alt="fast_redis" src="https://github.com/user-attachments/assets/c45eb482-a3da-442a-962d-a6ea44aa65a3" />
+
+
+
+
+
